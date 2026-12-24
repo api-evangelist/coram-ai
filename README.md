@@ -1,4 +1,4 @@
-# Coram Ai
+# Coram AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,11 +68,11 @@ Coram AI is an AI-native unified physical security platform that brings video su
 
 **Areas:** Company · Physical Security · Video Surveillance · Access Control · Artificial Intelligence · Security Cameras · Emergency Management · Computer Vision
 
-## Coram Ai on APIs.io
+## Coram AI on APIs.io
 
-Everything profiled for Coram Ai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coram-ai/](https://apis.io/providers/coram-ai/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Coram AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coram-ai/](https://apis.io/providers/coram-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (14)
 
 - [Coram Ai Alerts API](https://apis.io/apis/coram-ai/coram-ai-alerts-api/) — The alerts API from Coram Ai — 5 operation(s) for alerts.
 - [Coram Ai Camera Groups API](https://apis.io/apis/coram-ai/coram-ai-camera-groups-api/) — Organize cameras into logical collections for easier management. Camera groups allow you to categorize cameras by location, purpose, or any custom criteria.…
@@ -82,6 +82,12 @@ Everything profiled for Coram Ai is published on APIs.io rather than in this rep
 - [Coram Ai Locations API](https://apis.io/apis/coram-ai/coram-ai-locations-api/) — Manage physical site configurations where cameras and NVRs are deployed. Locations represent your facilities, buildings, or areas. Use these endpoints to…
 - [Coram Ai Nvrs API](https://apis.io/apis/coram-ai/coram-ai-nvrs-api/) — Control and monitor Network Video Recorders (NVRs) in your infrastructure. NVRs are hardware devices that record and store video from connected cameras. Use…
 - [Coram Ai Reunification API](https://apis.io/apis/coram-ai/coram-ai-reunification-api/) — Bulk-import your school reunification roster — schools, students (with guardians), teachers, staff, and class sections — programmatically, the API…
+- [Coram Ai Credentials API](https://apis.io/apis/coram-ai/coram-ai-credentials-api/) — View user credentials and assign or remove cards.
+- [Coram Ai Permissions API](https://apis.io/apis/coram-ai/coram-ai-permissions-api/) — Choose which doors users can unlock and when.
+- [Coram Ai Archives API](https://apis.io/apis/coram-ai/coram-ai-archives-api/) — List archive metadata and tags for your organization.
+- [Coram Ai Downloads API](https://apis.io/apis/coram-ai/coram-ai-downloads-api/) — A download is a background job that exports recorded video from your cameras as MP4 files.
+- [Coram Ai Face Profiles API](https://apis.io/apis/coram-ai/coram-ai-face-profiles-api/) — Create face profiles from photos so Coram recognizes people on your cameras, and list, read or delete them. You must hold each guest's consent for biometric…
+- [Coram Ai Webhooks API](https://apis.io/apis/coram-ai/coram-ai-webhooks-api/) — Recover webhook deliveries your endpoint never received. When a delivery fails on its last retry, Coram keeps the exact body it tried to send for 7 days.…
 
 ### Published properties
 
@@ -97,7 +103,44 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Coram Ai Agentic Access](https://apis.io/agentic-access/coram-ai/coram-ai-agentic-access/)
+- [Coram AI Agentic Access](https://apis.io/agentic-access/coram-ai/coram-ai-agentic-access/)
+
+#### JSON Schema (45)
+
+The data models the API reads and writes.
+
+- [AlertClipResponse](https://apis.io/schemas/coram-ai/coram-ai-alert-clip-response/)
+- [AlertDetailsResponse](https://apis.io/schemas/coram-ai/coram-ai-alert-details-response/)
+- [CameraGroupList](https://apis.io/schemas/coram-ai/coram-ai-camera-group-list/)
+- [CreateCameraGroupPayload](https://apis.io/schemas/coram-ai/coram-ai-create-camera-group-payload/)
+- [CreateCameraGroupResponse](https://apis.io/schemas/coram-ai/coram-ai-create-camera-group-response/)
+- [CreateDownloadRequest](https://apis.io/schemas/coram-ai/coram-ai-create-download-request/)
+- [CreateDownloadResponse](https://apis.io/schemas/coram-ai/coram-ai-create-download-response/)
+- [CreateFaceProfileRequest](https://apis.io/schemas/coram-ai/coram-ai-create-face-profile-request/)
+- [CreateFaceProfileResponse](https://apis.io/schemas/coram-ai/coram-ai-create-face-profile-response/)
+- [CreateFirearmAlertRequest](https://apis.io/schemas/coram-ai/coram-ai-create-firearm-alert-request/)
+- [CreateLocationPayload](https://apis.io/schemas/coram-ai/coram-ai-create-location-payload/)
+- [CreateLocationResponse](https://apis.io/schemas/coram-ai/coram-ai-create-location-response/)
+- [Credential](https://apis.io/schemas/coram-ai/coram-ai-credential/)
+- [CredentialList](https://apis.io/schemas/coram-ai/coram-ai-credential-list/)
+- [DeleteCameraResponse](https://apis.io/schemas/coram-ai/coram-ai-delete-camera-response/)
+- [DeveloperArchiveList](https://apis.io/schemas/coram-ai/coram-ai-developer-archive-list/)
+- [DoorList](https://apis.io/schemas/coram-ai/coram-ai-door-list/)
+- [Download](https://apis.io/schemas/coram-ai/coram-ai-download/)
+- [DownloadList](https://apis.io/schemas/coram-ai/coram-ai-download-list/)
+- [EventClipResponse](https://apis.io/schemas/coram-ai/coram-ai-event-clip-response/)
+- [EventList](https://apis.io/schemas/coram-ai/coram-ai-event-list/)
+- [FaceProfile](https://apis.io/schemas/coram-ai/coram-ai-face-profile/)
+- [FaceProfileList](https://apis.io/schemas/coram-ai/coram-ai-face-profile-list/)
+- [FailedWebhookDeliveryList](https://apis.io/schemas/coram-ai/coram-ai-failed-webhook-delivery-list/)
+- [FirearmAlertFeedbackRequest](https://apis.io/schemas/coram-ai/coram-ai-firearm-alert-feedback-request/)
+- …and 20 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Coram Ai Context](https://apis.io/jsonld/coram-ai/coram-ai-context/)
 
 #### Collections (8)
 
@@ -116,14 +159,32 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Coram Ai Openapi Overlay](https://apis.io/overlays/coram-ai/coram-ai-openapi-overlay/)
+- [Coram AI Openapi Overlay](https://apis.io/overlays/coram-ai/coram-ai-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Coram AI API Rules](https://apis.io/rules/coram-ai/coram-ai-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coram Ai Authentication](https://apis.io/security/coram-ai/coram-ai-authentication/)
-- [Coram Ai Domain Security](https://apis.io/security/coram-ai/coram-ai-domain-security/)
+- [Coram AI Authentication](https://apis.io/security/coram-ai/coram-ai-authentication/)
+- [Coram AI Domain Security](https://apis.io/security/coram-ai/coram-ai-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Coram AI Plans Pricing](https://apis.io/plans/coram-ai/coram-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Coram AI Rate Limits](https://apis.io/rate-limits/coram-ai/coram-ai-rate-limits/)
 
 ## Where to find this API
 
@@ -136,24 +197,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Sign up](https://app.coram.ai)
 - [Support](https://help.coram.ai/en/)
 - [Blog](https://www.coram.ai/blog)
+- [Security](https://security.coram.ai/)
 - [Terms of service](https://www.coram.ai/terms-of-service)
 - [Privacy policy](https://www.coram.ai/privacy-policy)
 - [Status](https://status.coram.ai)
 
 ## API Evangelist rating
 
-**Kin Score 41.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 50.6 |
-| Contract governance | 4.5 |
-| Operational transparency | 31.6 |
+| Contract quality | 60.4 |
+| Contract governance | 18.2 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 21.1 |
+| Access clarity | 31.9 |
 
-**Agent readiness 30.4** — agent-ready
+**Agent readiness 29.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -178,8 +240,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/coram-ai/](https://apis.io/providers/coram-ai/).
 
@@ -187,7 +254,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Coram Ai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Coram AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
